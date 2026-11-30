@@ -7,9 +7,9 @@
 
     <fragment
         android:id="@+id/FirstFragment"
-        android:name="com.jdoncel.cleanenergies.FirstFragment"
+        android:name="com.jdoncel.cleanenergies.CleanLanding"
         android:label="@string/first_fragment_label"
-        tools:layout="@layout/fragment_first">
+        tools:layout="@layout/activity_cleanlanding">
 
         <action
             android:id="@+id/action_FirstFragment_to_SecondFragment"
